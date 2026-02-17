@@ -8,7 +8,8 @@ public class Demo2Test {
 	@Test(groups="regression")
 	public void bike()
 	{
-		Reporter.log("Fascino",true);
+		System.out.println("Access 125");
+		System.out.println("Fascino");
 	}
 
 }

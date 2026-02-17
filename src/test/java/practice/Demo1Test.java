@@ -8,7 +8,9 @@ public class Demo1Test {
 	@Test(groups="smoke")
 	public void car()
 	{
-		Reporter.log("Toyoto",true);
+		System.out.println("Toyota");
+		System.out.println("Honda City");
+		
 	}
 
 }
